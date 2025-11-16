@@ -1,0 +1,5 @@
+SpeechRecognition
+pyttsx3
+Pillow
+pip install pipwin
+pipwin install pyaudio
